@@ -1,0 +1,10 @@
+ Python
+ pandas
+ SQL
+ Machine Learning
+ TensorFlow
+ PyTorch
+ React
+ TypeScript
+ HTML
+ CSS

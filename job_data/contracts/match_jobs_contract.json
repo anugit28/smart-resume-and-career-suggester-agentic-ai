@@ -1,0 +1,20 @@
+{
+"endpoint": "/match_jobs",
+"method": "POST",
+"headers": { "Authorization": "Bearer <token>" },
+"request": {
+"user": { "id": "string (optional)", "resume_text": "string (optional)" },
+"jobs": [
+ {
+ "title": "string",
+ "company": "string",
+ "description": "string",
+ "skills": ["string"],
+ "location": "string",
+ "url": "string",
+ "posted_date": "YYYY-MM-DD",
+ "source": "string"
+ }
+ ]
+ }
+ }

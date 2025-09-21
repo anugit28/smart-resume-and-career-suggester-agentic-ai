@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Junior Data Scientist",
+    "company": "",
+    "description": "We need a Data Scientist with Python, pandas, SQL. Work on ML models.",
+    "skills": [
+      "Python",
+      "SQL",
+      "pandas"
+    ],
+    "location": "",
+    "url": "https://example.com/jobs/123",
+    "posted_date": "",
+    "source": "mock"
+  },
+  {
+    "title": "Frontend Engineer",
+    "company": "",
+    "description": "React, TypeScript, HTML/CSS. Build responsive UI.",
+    "skills": [
+      "CSS",
+      "HTML",
+      "React",
+      "TypeScript"
+    ],
+    "location": "",
+    "url": "https://example.com/jobs/456",
+    "posted_date": "",
+    "source": "mock"
+  }
+]
