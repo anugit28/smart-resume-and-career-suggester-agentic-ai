@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pypdf2
+docx2txt
+spacy
+google-generativeai

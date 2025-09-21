@@ -1,0 +1,10 @@
+[
+  {
+    "id": "job-1",
+    "title": "Backend Developer",
+    "company": "TechCorp",
+    "location": "Remote",
+    "description": "Looking for a Backend Developer with Python, FastAPI, Docker, cloud DB experience",
+    "skills": ["Python","FastAPI","Docker","SQL"]
+  }
+]
